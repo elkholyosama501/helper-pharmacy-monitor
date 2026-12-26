@@ -25,5 +25,6 @@ mobile_app/android/.gradle/
 mobile_app/android/local.properties
 mobile_app/.flutter-plugins*
 *.apk
+!releases/helper-mobile-release.apk
 *.aab
 *.zip
