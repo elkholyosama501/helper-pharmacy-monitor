@@ -1,0 +1,119 @@
+{
+  "_comment": "بعد تشغيل scan_helper.bat على جهاز الصيدلية، عدّل أسماء الملفات والأعمدة هنا لتطابق ملفات Helper بالضبط.",
+  "tables": {
+    "inventory_items": {
+      "dbf_file": "ITEMS.DBF",
+      "primary_key": "ITEM_CODE",
+      "columns": {
+        "helper_item_code": "ITEM_CODE",
+        "barcode": "BARCODE",
+        "name_ar": "ITEM_NAME",
+        "name_en": "ITEM_ENAME",
+        "category": "GROUP_NAME",
+        "unit": "UNIT_NAME",
+        "cost_price": "COST_PRICE",
+        "sale_price": "SALE_PRICE",
+        "discount_pct": "DISC_PCT",
+        "stock_qty": "QTY",
+        "reorder_level": "MIN_QTY",
+        "batch_no": "BATCH_NO",
+        "expiry_date": "EXP_DATE"
+      },
+      "writable_fields": {
+        "sale_price": "SALE_PRICE",
+        "discount_pct": "DISC_PCT"
+      }
+    },
+    "invoices": {
+      "dbf_file": "SALES.DBF",
+      "primary_key": "INV_NO",
+      "columns": {
+        "helper_inv_no": "INV_NO",
+        "invoice_type": "INV_TYPE",
+        "payment_method": "PAY_TYPE",
+        "cashier_name": "USER_NAME",
+        "customer_name": "CUST_NAME",
+        "shift_code": "SHIFT_NO",
+        "items_count": "ITEMS_CNT",
+        "subtotal": "TOTAL_AMT",
+        "discount_amount": "DISC_AMT",
+        "discount_pct": "DISC_PCT",
+        "net_total": "NET_AMT",
+        "estimated_profit": "PROFIT_AMT",
+        "created_at": "INV_DATE"
+      },
+      "writable_fields": {
+        "approval_status": "APPROVED"
+      }
+    },
+    "shifts": {
+      "dbf_file": "SHIFTS.DBF",
+      "primary_key": "SHIFT_NO",
+      "columns": {
+        "helper_shift_code": "SHIFT_NO",
+        "cashier_name": "USER_NAME",
+        "opened_at": "OPEN_DT",
+        "closed_at": "CLOSE_DT",
+        "status": "STATUS",
+        "opening_cash": "OPEN_CASH",
+        "expected_cash": "EXP_CASH",
+        "actual_cash": "ACT_CASH",
+        "variance": "DIFF_CASH",
+        "cash_sales": "CASH_SALE",
+        "card_sales": "CARD_SALE",
+        "credit_sales": "CRED_SALE",
+        "returns_total": "RET_TOTAL",
+        "invoices_count": "INV_CNT"
+      }
+    },
+    "suppliers": {
+      "dbf_file": "SUPPLIERS.DBF",
+      "primary_key": "SUP_CODE",
+      "columns": {
+        "helper_sup_code": "SUP_CODE",
+        "name": "SUP_NAME",
+        "phone": "PHONE",
+        "balance_due": "BALANCE",
+        "total_purchases_month": "MONTH_PUR",
+        "last_invoice_date": "LAST_DATE"
+      }
+    },
+    "customers": {
+      "dbf_file": "CUSTOMERS.DBF",
+      "primary_key": "CUST_CODE",
+      "columns": {
+        "helper_cust_code": "CUST_CODE",
+        "name": "CUST_NAME",
+        "phone": "PHONE",
+        "credit_balance": "BALANCE",
+        "credit_limit": "CR_LIMIT",
+        "last_payment_date": "LAST_PAY",
+        "last_purchase_date": "LAST_BUY"
+      }
+    },
+    "employees": {
+      "dbf_file": "USERS.DBF",
+      "primary_key": "USER_CODE",
+      "columns": {
+        "helper_emp_code": "USER_CODE",
+        "name": "USER_NAME",
+        "role_title": "JOB_TITLE",
+        "phone": "PHONE",
+        "is_active": "IS_ACTIVE",
+        "can_apply_discount": "CAN_DISC",
+        "max_discount_pct": "MAX_DISC",
+        "can_void_invoice": "CAN_VOID",
+        "can_process_return": "CAN_RET",
+        "can_edit_price": "CAN_PRICE"
+      },
+      "writable_fields": {
+        "is_active": "IS_ACTIVE",
+        "can_apply_discount": "CAN_DISC",
+        "max_discount_pct": "MAX_DISC",
+        "can_void_invoice": "CAN_VOID",
+        "can_process_return": "CAN_RET",
+        "can_edit_price": "CAN_PRICE"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "server_url": "https://YOUR-SERVER-DOMAIN-OR-IP:8000",
+  "agent_api_key": "helper-agent-key-change-me-2026",
+  "agent_name": "Helper-PC-Main",
+  "helper_data_path": "D:\\Helper\\Data",
+  "encoding": "cp1256",
+  "sync_interval_seconds": 15,
+  "command_poll_interval_seconds": 5,
+  "enable_writes": false,
+  "dry_run_writes": true,
+  "backup_dir": "backups",
+  "use_snapshot_copy": true,
+  "table_mapping_file": "table_mapping.json"
+}

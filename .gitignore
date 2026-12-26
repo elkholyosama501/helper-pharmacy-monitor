@@ -1,0 +1,29 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+.env
+backend/data/
+
+# FoxPro agent local data & backups
+foxpro_agent/config.json
+foxpro_agent/table_mapping.json
+foxpro_agent/schema_report.json
+foxpro_agent/sample_schema_report.json
+foxpro_agent/sample_helper_data/
+foxpro_agent/backups/
+
+# Flutter / Android build outputs
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/.gradle/
+mobile_app/android/.gradle/
+mobile_app/android/local.properties
+mobile_app/.flutter-plugins*
+*.apk
+*.aab
+*.zip

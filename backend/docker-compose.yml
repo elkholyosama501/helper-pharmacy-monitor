@@ -1,0 +1,17 @@
+services:
+  helper-api:
+    build: .
+    container_name: helper-pharmacy-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - HELPER_JWT_SECRET=${HELPER_JWT_SECRET:-change-this-strong-secret-in-production}
+      - HELPER_AGENT_API_KEY=${HELPER_AGENT_API_KEY:-change-this-agent-key-in-production}
+      - HELPER_SEED_DEMO=${HELPER_SEED_DEMO:-true}
+      - HELPER_DATA_DIR=/app/data
+    volumes:
+      - helper_data:/app/data
+
+volumes:
+  helper_data:
